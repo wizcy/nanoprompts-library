@@ -51,4 +51,4 @@ If you have ideas on how to fix this, please share!
 
 ---
 
-💡 For general questions, please use [GitHub Discussions](https://github.com/wencongyu@gmail.com/nanoprompts-library/discussions) instead.
+💡 For general questions, please use [GitHub Discussions](https://github.com/wizcy/nanoprompts-library/discussions) instead.

@@ -16,7 +16,7 @@ This guide will help you set up your own instance of the NanoPrompts Library rep
 
 2. **Clone your new repository**
    ```bash
-   git clone https://github.com/YOUR-USERNAME/nanoprompts-library.git
+   git clone https://github.com/wizcy/nanoprompts-library.git
    cd nanoprompts-library
    ```
 
@@ -49,7 +49,7 @@ cd /Volumes/ZX1/python/web/nanoprompt1/github-repo-template
 git init
 
 # Add remote (replace with your repository URL)
-git remote add origin https://github.com/YOUR-USERNAME/nanoprompts-library.git
+git remote add origin https://github.com/wizcy/nanoprompts-library.git
 
 # Stage all files
 git add .
@@ -93,7 +93,7 @@ Go to your repository settings and configure:
 
 #### GitHub Pages (Optional but Recommended)
 - Source: `gh-pages` branch or `main` branch / `docs` folder
-- This creates an additional site at: https://YOUR-USERNAME.github.io/nanoprompts-library
+- This creates an additional site at: https://wizcy.github.io/nanoprompts-library
 
 ---
 
@@ -209,7 +209,7 @@ Once your repository is set up:
 
    A curated collection of effective AI prompts for ChatGPT, Claude, and more.
 
-   ⭐ Star the repo: https://github.com/YOUR-USERNAME/nanoprompts-library
+   ⭐ Star the repo: https://github.com/wizcy/nanoprompts-library
    🌐 Full guides: https://nanoprompts.org
 
    #AI #ChatGPT #PromptEngineering
@@ -254,7 +254,7 @@ Once your repository is set up:
 
 1. **Header Navigation**
    ```html
-   <a href="https://github.com/YOUR-USERNAME/nanoprompts-library"
+   <a href="https://github.com/wizcy/nanoprompts-library"
       target="_blank"
       class="github-link">
      <svg><!-- GitHub icon --></svg>
@@ -265,7 +265,7 @@ Once your repository is set up:
 2. **Footer Links**
    ```html
    <footer>
-     <a href="https://github.com/YOUR-USERNAME/nanoprompts-library">
+     <a href="https://github.com/wizcy/nanoprompts-library">
        ⭐ Star us on GitHub
      </a>
    </footer>
@@ -275,7 +275,7 @@ Once your repository is set up:
    ```html
    <div class="contribute-section">
      <p>Help improve this prompt!</p>
-     <a href="https://github.com/YOUR-USERNAME/nanoprompts-library/edit/main/prompts/[path-to-file].md">
+     <a href="https://github.com/wizcy/nanoprompts-library/edit/main/prompts/[path-to-file].md">
        Edit on GitHub
      </a>
    </div>
@@ -359,7 +359,7 @@ jobs:
 - **Star History:** https://star-history.com/
 - **GitHub Stats:** Add to README
   ```markdown
-  ![GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&repo=nanoprompts-library)
+  ![GitHub stats](https://github-readme-stats.vercel.app/api?username=wizcy&repo=nanoprompts-library)
   ```
 
 ---

@@ -73,5 +73,5 @@ Who would benefit from this prompt? When should they use it?
 💡 **Ready to contribute?**
 - Read our [Contributing Guide](../../CONTRIBUTING.md)
 - Use the [Prompt Template](../../CONTRIBUTING.md#prompt-template)
-- Submit a [Pull Request](https://github.com/wencongyu@gmail.com/nanoprompts-library/pulls)
+- Submit a [Pull Request](https://github.com/wizcy/nanoprompts-library/pulls)
 - Visit [nanoprompts.org](https://nanoprompts.org) for more resources

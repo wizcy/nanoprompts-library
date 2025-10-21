@@ -7,9 +7,9 @@
 [![Website](https://img.shields.io/badge/Website-nanoprompts.org-blue?style=for-the-badge)](https://nanoprompts.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=for-the-badge)](http://makeapullrequest.com)
-[![GitHub stars](https://img.shields.io/github/stars/wencongyu@gmail.com/nanoprompts-library?style=for-the-badge)](https://github.com/wencongyu@gmail.com/nanoprompts-library/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/wizcy/nanoprompts-library?style=for-the-badge)](https://github.com/wizcy/nanoprompts-library/stargazers)
 
-[🌐 Website](https://nanoprompts.org) • [📖 Docs](https://nanoprompts.org/getting-started) • [🤝 Contribute](#-contributing) • [💬 Discussions](https://github.com/wencongyu@gmail.com/nanoprompts-library/discussions)
+[🌐 Website](https://nanoprompts.org) • [📖 Docs](https://nanoprompts.org/getting-started) • [🤝 Contribute](#-contributing) • [💬 Discussions](https://github.com/wizcy/nanoprompts-library/discussions)
 
 </div>
 
@@ -233,8 +233,8 @@ For comprehensive guides, tutorials, and advanced techniques, visit **[nanopromp
 ### 💬 Get Involved
 
 - 🌐 **Website**: [nanoprompts.org](https://nanoprompts.org)
-- 💭 **Discussions**: [GitHub Discussions](https://github.com/wencongyu@gmail.com/nanoprompts-library/discussions)
-- 🐛 **Issues**: [Report bugs or request features](https://github.com/wencongyu@gmail.com/nanoprompts-library/issues)
+- 💭 **Discussions**: [GitHub Discussions](https://github.com/wizcy/nanoprompts-library/discussions)
+- 🐛 **Issues**: [Report bugs or request features](https://github.com/wizcy/nanoprompts-library/issues)
 - 📧 **Contact**: Visit [nanoprompts.org/contact](https://nanoprompts.org/contact)
 
 ### 🎓 Learning Together
@@ -250,11 +250,11 @@ Join our growing community of AI enthusiasts! Share your experiences, ask questi
 
 ## 📊 Repository Stats
 
-![GitHub stars](https://img.shields.io/github/stars/wencongyu@gmail.com/nanoprompts-library?style=social)
-![GitHub forks](https://img.shields.io/github/forks/wencongyu@gmail.com/nanoprompts-library?style=social)
-![GitHub watchers](https://img.shields.io/github/watchers/wencongyu@gmail.com/nanoprompts-library?style=social)
-![GitHub contributors](https://img.shields.io/github/contributors/wencongyu@gmail.com/nanoprompts-library)
-![GitHub last commit](https://img.shields.io/github/last-commit/wencongyu@gmail.com/nanoprompts-library)
+![GitHub stars](https://img.shields.io/github/stars/wizcy/nanoprompts-library?style=social)
+![GitHub forks](https://img.shields.io/github/forks/wizcy/nanoprompts-library?style=social)
+![GitHub watchers](https://img.shields.io/github/watchers/wizcy/nanoprompts-library?style=social)
+![GitHub contributors](https://img.shields.io/github/contributors/wizcy/nanoprompts-library)
+![GitHub last commit](https://img.shields.io/github/last-commit/wizcy/nanoprompts-library)
 
 ---
 
@@ -276,7 +276,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 Special thanks to:
 
-- All our amazing [contributors](https://github.com/wencongyu@gmail.com/nanoprompts-library/graphs/contributors)
+- All our amazing [contributors](https://github.com/wizcy/nanoprompts-library/graphs/contributors)
 - The AI community for sharing knowledge and best practices
 - Everyone who has starred, forked, or shared this project
 
@@ -307,7 +307,7 @@ Special thanks to:
 - 📖 **Documentation**: [nanoprompts.org/getting-started](https://nanoprompts.org/getting-started)
 - 🤝 **Contribute**: [CONTRIBUTING.md](./CONTRIBUTING.md)
 - 📧 **Contact**: [nanoprompts.org/contact](https://nanoprompts.org/contact)
-- 💬 **Discussions**: [GitHub Discussions](https://github.com/wencongyu@gmail.com/nanoprompts-library/discussions)
+- 💬 **Discussions**: [GitHub Discussions](https://github.com/wizcy/nanoprompts-library/discussions)
 
 ---
 
@@ -320,7 +320,7 @@ If you find NanoPrompts helpful, please consider:
 - ⭐ **Starring** this repository
 - 🔀 **Forking** and contributing
 - 📢 **Sharing** with your network
-- 💬 **Joining** our [discussions](https://github.com/wencongyu@gmail.com/nanoprompts-library/discussions)
+- 💬 **Joining** our [discussions](https://github.com/wizcy/nanoprompts-library/discussions)
 
 ### Made with ❤️ by the NanoPrompts Community
 

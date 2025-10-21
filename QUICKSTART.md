@@ -87,7 +87,7 @@ cd github-repo-template
 git init
 
 # Add remote
-git remote add origin https://github.com/YOUR-USERNAME/nanoprompts-library.git
+git remote add origin https://github.com/wizcy/nanoprompts-library.git
 
 # Stage all files
 git add .
@@ -166,13 +166,13 @@ Search and replace placeholders:
 ```bash
 # Find all references to update
 grep -r "wizcy" .
-grep -r "YOUR-USERNAME" .
+grep -r "wizcy" .
 
 # Replace with your info (macOS)
-find . -type f -name "*.md" -exec sed -i '' 's/wizcy/YOUR-ACTUAL-USERNAME/g' {} +
+find . -type f -name "*.md" -exec sed -i '' 's/wizcy/wizcy/g' {} +
 
 # Or on Linux
-find . -type f -name "*.md" -exec sed -i 's/wizcy/YOUR-ACTUAL-USERNAME/g' {} +
+find . -type f -name "*.md" -exec sed -i 's/wizcy/wizcy/g' {} +
 ```
 
 ### 3. Customize for Your Needs
@@ -208,7 +208,7 @@ find . -type f -name "*.md" -exec sed -i 's/wizcy/YOUR-ACTUAL-USERNAME/g' {} +
 #### 1. Footer Link
 ```html
 <footer>
-  <a href="https://github.com/YOUR-USERNAME/nanoprompts-library" target="_blank">
+  <a href="https://github.com/wizcy/nanoprompts-library" target="_blank">
     <i class="fab fa-github"></i> Star us on GitHub
   </a>
 </footer>
@@ -217,7 +217,7 @@ find . -type f -name "*.md" -exec sed -i 's/wizcy/YOUR-ACTUAL-USERNAME/g' {} +
 #### 2. Header Button
 ```html
 <nav>
-  <a href="https://github.com/YOUR-USERNAME/nanoprompts-library" class="github-btn">
+  <a href="https://github.com/wizcy/nanoprompts-library" class="github-btn">
     View on GitHub
   </a>
 </nav>
@@ -227,7 +227,7 @@ find . -type f -name "*.md" -exec sed -i 's/wizcy/YOUR-ACTUAL-USERNAME/g' {} +
 ```html
 <!-- On each prompt page -->
 <div class="edit-on-github">
-  <a href="https://github.com/YOUR-USERNAME/nanoprompts-library/edit/main/prompts/[category]/[file].md">
+  <a href="https://github.com/wizcy/nanoprompts-library/edit/main/prompts/[category]/[file].md">
     ✏️ Edit this prompt on GitHub
   </a>
 </div>
@@ -284,7 +284,7 @@ chmod +x init-repo.sh
 
 3. Try with SSH instead:
    ```bash
-   git remote set-url origin git@github.com:YOUR-USERNAME/nanoprompts-library.git
+   git remote set-url origin git@github.com:wizcy/nanoprompts-library.git
    ```
 
 ### Files not showing on GitHub

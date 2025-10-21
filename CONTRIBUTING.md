@@ -84,7 +84,7 @@ Help make our documentation better!
 
 ### 5. 💬 Participate in Discussions
 
-Join conversations in [GitHub Discussions](https://github.com/wencongyu@gmail.com/nanoprompts-library/discussions):
+Join conversations in [GitHub Discussions](https://github.com/wizcy/nanoprompts-library/discussions):
 - Share your experiences
 - Ask questions
 - Help others
@@ -383,7 +383,7 @@ For more detailed guidance, visit [nanoprompts.org](https://nanoprompts.org/guid
 1. **Fork the repository**
    ```bash
    # Click "Fork" button on GitHub, then clone your fork
-   git clone https://github.com/YOUR-USERNAME/nanoprompts-library.git
+   git clone https://github.com/wizcy/nanoprompts-library.git
    cd nanoprompts-library
    ```
 
@@ -515,7 +515,7 @@ Any additional information or context about your submission.
 ### Contributors
 
 All contributors are:
-- Listed on our [Contributors page](https://github.com/wencongyu@gmail.com/nanoprompts-library/graphs/contributors)
+- Listed on our [Contributors page](https://github.com/wizcy/nanoprompts-library/graphs/contributors)
 - Mentioned in release notes for significant contributions
 - Eligible for featured contributor spots on [nanoprompts.org](https://nanoprompts.org)
 
@@ -534,8 +534,8 @@ Top contributors may be featured on [nanoprompts.org](https://nanoprompts.org/co
 ### Where to Get Help
 
 - **📖 Documentation:** [nanoprompts.org/getting-started](https://nanoprompts.org/getting-started)
-- **💭 Discussions:** [GitHub Discussions](https://github.com/wencongyu@gmail.com/nanoprompts-library/discussions)
-- **🐛 Issues:** [GitHub Issues](https://github.com/wencongyu@gmail.com/nanoprompts-library/issues)
+- **💭 Discussions:** [GitHub Discussions](https://github.com/wizcy/nanoprompts-library/discussions)
+- **🐛 Issues:** [GitHub Issues](https://github.com/wizcy/nanoprompts-library/issues)
 - **🌐 Website:** [nanoprompts.org/contact](https://nanoprompts.org/contact)
 
 ### Discussion Categories
@@ -556,11 +556,11 @@ Every contribution, no matter how small, makes a difference. Thank you for being
 Not sure about something? Here's what to do:
 
 1. Check our [FAQ on nanoprompts.org](https://nanoprompts.org/faq)
-2. Search [existing discussions](https://github.com/wencongyu@gmail.com/nanoprompts-library/discussions)
-3. Open a [new discussion](https://github.com/wencongyu@gmail.com/nanoprompts-library/discussions/new)
+2. Search [existing discussions](https://github.com/wizcy/nanoprompts-library/discussions)
+3. Open a [new discussion](https://github.com/wizcy/nanoprompts-library/discussions/new)
 
 We're here to help! 🚀
 
 ---
 
-[← Back to README](./README.md) • [Visit nanoprompts.org](https://nanoprompts.org) • [View Contributors](https://github.com/wencongyu@gmail.com/nanoprompts-library/graphs/contributors)
+[← Back to README](./README.md) • [Visit nanoprompts.org](https://nanoprompts.org) • [View Contributors](https://github.com/wizcy/nanoprompts-library/graphs/contributors)

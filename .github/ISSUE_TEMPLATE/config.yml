@@ -1,11 +1,11 @@
 blank_issues_enabled: false
 contact_links:
   - name: 💬 GitHub Discussions
-    url: https://github.com/wencongyu@gmail.com/nanoprompts-library/discussions
+    url: https://github.com/wizcy/nanoprompts-library/discussions
     about: Ask questions, share ideas, or discuss prompts with the community
   - name: 📖 Documentation
     url: https://nanoprompts.org
     about: Visit our comprehensive documentation and guides at nanoprompts.org
   - name: ❓ General Questions
-    url: https://github.com/wencongyu@gmail.com/nanoprompts-library/discussions/categories/q-a
+    url: https://github.com/wizcy/nanoprompts-library/discussions/categories/q-a
     about: Ask general questions in our Q&A discussions
